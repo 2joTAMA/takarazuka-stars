@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Wikipedia日本語版（宝塚歌劇団◯期生・各組・個人の記事）から自動取得",
- "importedAt": "2026-11-01",
+ "importedAt": "2026-11-15",
  "debuts": {
   "47": {
    "y": 1961,
@@ -262,6 +262,11 @@
    "y": 2025,
    "t": "阿修羅城の瞳／エスペラント！",
    "troupe": "星組"
+  },
+  "112": {
+   "y": 2026,
+   "t": "黒蜥蜴／Diamond IMPULSE",
+   "troupe": "宙組"
   }
  },
  "stars": [
@@ -724,7 +729,7 @@
   {"id":"108-6","name":"花恋こまち","kana":"かれん こまち","term":108,"order":6,"role":"musume","troupe":"sora","statuses":["shinko"],"works":[{"y":2025,"t":"Razzle Dazzle（ラズル ダズル）","k":"shinko","g":"sora"}]},
   {"id":"108-7","name":"馳琉輝","kana":"はせ るき","term":108,"order":7,"role":"otoko","troupe":"hoshi","statuses":["shinko"],"works":[{"y":2026,"t":"RRR × TAKA”R”AZUKA ～√Rama～","k":"shinko","g":"hoshi"}]},
   {"id":"108-8","name":"滝みらい","kana":"たき みらい","term":108,"order":8,"role":"otoko","troupe":"hana","statuses":[]},
-  {"id":"108-9","name":"光稀れん","kana":"こうき れん","term":108,"order":9,"role":"otoko","troupe":"hana","statuses":[]},
+  {"id":"108-9","name":"光稀れん","kana":"こうき れん","term":108,"order":9,"role":"otoko","troupe":"hana","statuses":["shinko"],"works":[{"y":2026,"t":"エリザベート—愛と死の輪舞—","k":"shinko","g":"hana"}]},
   {"id":"108-10","name":"苑利香輝","kana":"えんり こうき","term":108,"order":10,"role":"otoko","troupe":"yuki","statuses":["shinko"],"works":[{"y":2025,"t":"ROBIN THE HERO／オーヴァチュア!","k":"shinko","g":"yuki"}]},
   {"id":"108-11","name":"愛城美紗","kana":"あいしろ みさ","term":108,"order":11,"role":"musume","troupe":"sora","statuses":[]},
   {"id":"108-12","name":"紗香にいな","kana":"さこう にいな","term":108,"order":12,"role":"musume","troupe":"yuki","statuses":[]},
